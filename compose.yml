@@ -1,0 +1,11 @@
+services:
+  flatfile-csv-formatter:
+    container_name: flatfile-csv-formatter
+    user: node
+    build: ./.docker/node
+    volumes:
+      - ./:/workspace
+    stdin_open: true
+    network_mode: host
+    env_file:
+      - .env

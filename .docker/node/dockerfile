@@ -1,0 +1,2 @@
+# Base image
+FROM node:27.0.0 as node
